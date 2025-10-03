@@ -1,2 +1,8 @@
-main {
+* {
+  background-color: #22272b;
+}
+nav
+{
+  color: white;
+  background-color: #blue;
 }
